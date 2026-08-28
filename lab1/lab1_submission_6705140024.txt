@@ -1,0 +1,19 @@
+===BEGIN LAB1 SUBMISSION===
+student_id: 6705140024
+timestamp: 2026-08-28T09:35:30Z
+hostname: ubuntu
+---[user: getent passwd]---
+bob743:x:1002:1004::/home/bob743:/bin/bash
+---[group: getent group]---
+research:x:1003:bob743
+---[user-in-group: id]---
+uid=1002(bob743) gid=1004(bob743) groups=1004(bob743),1003(research)
+---[file stat: home file mode/owner]---
+/home/bob743/report_1900.txt mode=640 owner=bob743 group=research
+---[sshd effective config]---
+port 2505
+permitrootlogin no
+passwordauthentication no
+---[integrity]---
+sshd_sha256: a6897c8e5287e6ae1fbf6fd75b6ebfeb7f0527f97ea057bb7d650af22bae4684
+===END LAB1 SUBMISSION===
