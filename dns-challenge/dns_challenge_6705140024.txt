@@ -1,0 +1,22 @@
+===BEGIN DNS CHALLENGE SUBMISSION===
+student_id: 6705140024
+assigned_zone: harbor.lab
+timestamp: 2026-12-26T13:13:23Z
+---[zone file: /etc/bind/db.harbor.lab]---
+$TTL 604800
+@       IN  SOA ns1.harbor.lab. admin.harbor.lab. ( 2026122601 604800 86400 2419200 604800 )
+@       IN  NS  ns1.harbor.lab.
+ns1     IN  A   192.168.115.1
+www     IN  A   192.168.115.21
+mail    IN  A   192.168.115.73
+wiki    IN  A   192.168.115.141
+---[named-checkzone]---
+zone harbor.lab/IN: loaded serial 2026122601
+OK
+---[dig @127.0.0.1 www.harbor.lab]---
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 18228
+;; flags: qr aa rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+; EDNS: version: 0, flags:; udp: 1232
+;www.harbor.lab.			IN	A
+www.harbor.lab.		604800	IN	A	192.168.115.21
+===END DNS CHALLENGE SUBMISSION===
